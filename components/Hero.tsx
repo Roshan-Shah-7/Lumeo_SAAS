@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { ArrowRight, StarIcon } from "./icons";
 import { SiSlack, SiIntercom, SiZendesk, SiGmail, SiDiscord } from "react-icons/si";
 import { FaTwitter } from "react-icons/fa";
@@ -116,12 +117,12 @@ export default function Hero() {
 
                     {/* Buttons */}
                     <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <button className="group w-full sm:w-auto px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl hover:shadow-xl hover:shadow-indigo-500/25 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <Link href="/signup" className="group w-full sm:w-auto px-8 py-4 text-base font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl hover:shadow-xl hover:shadow-indigo-500/25 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2">
                             Start Free — No Card Needed
                             <span className="group-hover:translate-x-1 transition-transform">
                                 <ArrowRight />
                             </span>
-                        </button>
+                        </Link>
                         <button className="w-full sm:w-auto px-8 py-4 text-base font-semibold text-gray-700 bg-white border border-gray-200 rounded-2xl hover:border-indigo-300 hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5">
                             Watch Demo
                         </button>

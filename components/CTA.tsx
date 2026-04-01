@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight } from "./icons";
 
 export default function CTA() {
@@ -19,12 +20,12 @@ export default function CTA() {
                 </p>
 
                 <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <button className="group w-full sm:w-auto px-8 py-4 text-base font-semibold text-indigo-600 bg-white rounded-2xl hover:shadow-xl hover:shadow-white/20 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                    <Link href="/signup" className="group w-full sm:w-auto px-8 py-4 text-base font-semibold text-indigo-600 bg-white rounded-2xl hover:shadow-xl hover:shadow-white/20 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2">
                         Start Free Today
                         <span className="group-hover:translate-x-1 transition-transform">
                             <ArrowRight />
                         </span>
-                    </button>
+                    </Link>
                     <button className="w-full sm:w-auto px-8 py-4 text-base font-semibold text-white border-2 border-white/30 rounded-2xl hover:bg-white/10 hover:border-white/50 transition-all duration-300 hover:-translate-y-0.5">
                         Book a Demo
                     </button>

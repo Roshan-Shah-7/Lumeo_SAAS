@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { LumeoLogo } from "./icons";
 
 const navLinks = [
@@ -52,12 +53,12 @@ export default function Header() {
 
                     {/* Desktop CTA */}
                     <div className="hidden md:flex items-center gap-3">
-                        <button className="px-4 py-2 text-sm font-medium text-gray-700 hover:text-indigo-600 transition-colors">
+                        <Link href="/login" className="px-4 py-2 text-sm font-medium text-gray-700 hover:text-indigo-600 transition-colors">
                             Log in
-                        </button>
-                        <button className="px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl hover:shadow-lg hover:shadow-indigo-500/25 transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0">
+                        </Link>
+                        <Link href="/signup" className="px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl hover:shadow-lg hover:shadow-indigo-500/25 transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0">
                             Start Free
-                        </button>
+                        </Link>
                     </div>
 
                     {/* Mobile Toggle */}
@@ -94,12 +95,12 @@ export default function Header() {
                             </a>
                         ))}
                         <div className="pt-3 flex flex-col gap-2">
-                            <button className="w-full px-4 py-3 text-sm font-medium text-gray-700 border border-gray-200 rounded-xl hover:border-indigo-300 transition-colors">
+                            <Link href="/login" className="w-full text-center px-4 py-3 text-sm font-medium text-gray-700 border border-gray-200 rounded-xl hover:border-indigo-300 transition-colors">
                                 Log in
-                            </button>
-                            <button className="w-full px-4 py-3 text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl">
+                            </Link>
+                            <Link href="/signup" className="w-full text-center px-4 py-3 text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl">
                                 Start Free
-                            </button>
+                            </Link>
                         </div>
                     </div>
                 </div>

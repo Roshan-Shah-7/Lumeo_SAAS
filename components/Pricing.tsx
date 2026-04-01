@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { PricingCheckIcon } from "./icons";
 
 const getTiers = (annual: boolean) => [
@@ -157,14 +158,14 @@ export default function Pricing() {
                                 </p>
                             </div>
 
-                            <button
-                                className={`w-full py-3.5 text-sm font-semibold rounded-xl transition-all duration-300 ${tier.popular
+                            <Link href="/signup"
+                                className={`block text-center w-full py-3.5 text-sm font-semibold rounded-xl transition-all duration-300 ${tier.popular
                                         ? "bg-white text-indigo-600 hover:bg-indigo-50 shadow-lg hover:shadow-xl"
                                         : "bg-gray-900 text-white hover:bg-gray-800 hover:shadow-lg"
                                     }`}
                             >
                                 {tier.cta}
-                            </button>
+                            </Link>
 
                             <div className="mt-8 space-y-3">
                                 {tier.features.map((feature, j) => (
